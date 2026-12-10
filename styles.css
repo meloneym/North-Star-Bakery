@@ -13,7 +13,14 @@ header {
     background-color: #6B3E26;
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 10px;
+}
+
+header img {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
 }
 
 nav ul {

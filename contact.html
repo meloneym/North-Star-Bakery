@@ -22,12 +22,13 @@
 <main>
     <section>
         <h2>Contact Us</h2>
-        <form action="#" method="post">
+        <form id="contactForm"></form>
             <fieldset>
                 <legend>Customer Information</legend>
                 <p>
                     <label for="name">Full Name:</label><br>
-                    <input type="text" id="name" name="name" required>
+                    <input type="text" id="name" name="name">
+                    <span id="nameError"></span>
                 </p>
                 <p>
                     <label for="email">Email Address:</label><br>
